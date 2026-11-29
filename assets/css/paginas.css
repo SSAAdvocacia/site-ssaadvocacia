@@ -139,3 +139,8 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.2; marg
   .author-box > div { grid-template-columns: 1fr; }
   .post-item .arrow { display: none; }
 }
+
+/* Páginas de texto legal (Termos de Uso) e 404 */
+.article-body.legal > p:first-of-type { font: inherit; color: #3c4532; }
+.article-body.legal h2 { font-size: 24px; }
+.author-chip > span:only-child { padding: 6px 4px; }
