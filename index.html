@@ -12,7 +12,12 @@
 <meta property="og:description" content="Advocacia empresarial com foco em prevenção, técnica e proximidade.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ssaadvocacia.com/">
-<meta property="og:image" content="https://ssaadvocacia.com/img/logo.png">
+<meta property="og:image" content="https://ssaadvocacia.com/img/compartilhamento.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sonsim, Santolin & Alves Advogados Associados">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/img/favicon-192.png" sizes="192x192" type="image/png">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/img/favicon-192.png">
@@ -251,7 +256,14 @@
   .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
   .contact h2 { font-size: clamp(34px, 4vw, 52px); margin: 18px 0 20px; }
   .contact .intro { color: var(--muted); max-width: 30em; }
-  .contact .map { display: block; width: 100%; height: 340px; border: 1px solid var(--line); margin-top: 72px; filter: grayscale(.35) sepia(.15); }
+  .contact .map { display: block; width: 100%; height: 340px; border: 1px solid var(--line); margin-top: 72px; }
+  .contact iframe.map { filter: grayscale(.35) sepia(.15); }
+  .map-placeholder { display: grid; place-items: center; text-align: center; padding: 24px; background: var(--cream) repeating-linear-gradient(45deg, transparent 0 22px, rgba(182,151,99,.07) 22px 23px); }
+  .map-placeholder > div { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+  .map-placeholder strong { font: 400 20px var(--serif); }
+  .map-placeholder span { color: var(--muted); font-size: 15px; }
+  .map-placeholder .btn { margin: 14px 0 6px; border: 0; cursor: pointer; }
+  .map-placeholder small { color: var(--muted); font-size: 12.5px; max-width: 34em; }
 
   .wa-card { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; background: var(--green); color: var(--on-dark); padding: 26px 28px; margin: 32px 0 8px; }
   .wa-card strong { display: block; font: 400 22px var(--serif); color: #fff; margin-bottom: 2px; }
@@ -355,6 +367,7 @@
     .contact .map { height: 260px; margin-top: 48px; }
   }
 </style>
+<script src="/assets/js/medicao.js"></script>
 </head>
 <body>
 <div class="progress" aria-hidden="true"></div>
@@ -757,7 +770,15 @@
         </form>
       </div>
 
-      <iframe class="map reveal" title="Mapa: localização do escritório em Cachoeiro de Itapemirim" src="https://www.google.com/maps?q=Rua+Rubens+Rangel,+26,+Otton+Marins,+Cachoeiro+de+Itapemirim+-+ES,+29301-802&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <!-- O mapa do Google só é carregado quando o visitante clica (evita cookies de terceiros sem ação do usuário) -->
+      <div class="map map-placeholder reveal" id="mapa">
+        <div>
+          <strong>Rua Rubens Rangel, 26, Térreo 01 · Otton Marins</strong>
+          <span>Cachoeiro de Itapemirim/ES · CEP 29301-802</span>
+          <button type="button" class="btn btn-primary" id="carregar-mapa">Mostrar mapa</button>
+          <small>Ao clicar, o mapa é carregado do Google Maps, que pode utilizar cookies próprios.</small>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -777,6 +798,8 @@
         <a href="#contato">Contato</a>
         <a href="/artigos/">Artigos</a>
         <a href="privacidade.html">Política de Privacidade</a>
+        <a href="/termos.html">Termos de Uso</a>
+        <a href="#" onclick="abrirPreferenciasCookies(); return false;">Preferências de cookies</a>
         <a href="https://www.instagram.com/ssa_advogadoss/" target="_blank" rel="noopener" class="footer-social">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1-.1 1.2-.1 1.6-.1 4.7s0 3.5.1 4.7c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.3-.4-.4-.8-.6-1.3-.8-.4-.2-1-.3-2.1-.4-1.2-.1-1.6-.1-4.7-.1zm0 3.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm0 8a3.1 3.1 0 1 0 0-6.2 3.1 3.1 0 0 0 0 6.2zm6.2-8.2a1.15 1.15 0 1 1-2.3 0 1.15 1.15 0 0 1 2.3 0z"/></svg>
           Instagram
@@ -856,6 +879,15 @@
     });
   }, { threshold: 0.12 }) : null;
   document.querySelectorAll('.reveal').forEach(el => io ? io.observe(el) : el.classList.add('in'));
+
+  document.getElementById('carregar-mapa').addEventListener('click', () => {
+    const iframe = document.createElement('iframe');
+    iframe.className = 'map';
+    iframe.title = 'Mapa: localização do escritório em Cachoeiro de Itapemirim';
+    iframe.src = 'https://www.google.com/maps?q=Rua+Rubens+Rangel,+26,+Otton+Marins,+Cachoeiro+de+Itapemirim+-+ES,+29301-802&output=embed';
+    iframe.referrerPolicy = 'no-referrer-when-downgrade';
+    document.getElementById('mapa').replaceWith(iframe);
+  });
 
   const form = document.getElementById('contact-form');
   const status = form.querySelector('.form-status');
