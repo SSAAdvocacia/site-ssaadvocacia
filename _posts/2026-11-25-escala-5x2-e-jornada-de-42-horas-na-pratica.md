@@ -82,7 +82,7 @@ Há um cuidado aqui. A dupla visita trata da autuação, e **não suspende o dir
 4. **Banco de horas:** saldo apurado em 15 de dezembro de 2026.
 5. **Norma coletiva:** identificação do que continua valendo e do que perdeu efeito.
 6. **Comunicação:** novo horário informado por escrito a cada empregado. O aviso, porém, não torna válida uma mudança que prejudique o trabalhador (CLT, art. 468).
-7. **eSocial:** horas semanais e escala de trabalho informadas, além do tempo parcial, se for o caso. O MTE indica o período de 16 de dezembro de 2026 a 15 de dezembro de 2027.
+7. **eSocial:** jornada atualizada pelo evento S-2206 até **15 de janeiro de 2027**, para as mudanças ocorridas em dezembro. A regra alcança, em geral, até quem já trabalhava de segunda a sexta. O prazo é só para o envio da informação.
 8. **Saúde e segurança:** Programa de Gerenciamento de Riscos (PGR) e pausas revistos, se houver prorrogação ou compensação de jornada.
 
 ## O que ainda está em aberto
@@ -97,4 +97,5 @@ Também convém começar a planejar a segunda etapa. Uma escala montada com cinc
 - [Emenda Constitucional nº 141/2026](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm)
 - [Decreto nº 13.173/2026, art. 5º](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13173.htm)
 - [MTE: perguntas e respostas sobre o fim da escala 6x1](https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/fim-da-escala-6-x-1), com referência às Portarias nº 2.041, nº 2.141 e nº 2.184/2026
+- [eSocial: mudanças de jornada devem ser informadas até 15 de janeiro](https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro)
 - STF, ADIs 8.041, 8.042, 8.051 e 8.052, Rel. Min. Flávio Dino, Plenário Virtual, sessão encerrada em 15/12/2026. Resultado conforme a [Agência Brasil](https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-conclui-julgamento-sobre-escala-5x2-com-flexibilizacao-de-regra)
